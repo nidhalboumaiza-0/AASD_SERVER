@@ -1,5 +1,7 @@
 # AASD Server
 
+> **Archived:** The maintained client and server now live together in [aasd-medical-platform](https://github.com/nidhalboumaiza-0/aasd-medical-platform), including Docker Compose, seeded patient and doctor accounts, and complete run instructions.
+
 Express API for the AASD medical application. It provides authentication, user management, appointments, conversations, file uploads, email flows, and real-time communication for the React client.
 
 ## Main Capabilities
