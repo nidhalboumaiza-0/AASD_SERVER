@@ -18,14 +18,38 @@ Express API for the AASD medical application. It provides authentication, user m
 - Socket.IO
 - JSON Web Tokens, bcrypt, Multer, and Nodemailer
 
-## Getting Started
+## Run Locally
 
-```bash
-npm install
-npm start
-```
+1. Install Node.js 18 or newer and start a local MongoDB instance, or create a MongoDB Atlas database.
+2. Open a terminal in the repository root and install the dependencies:
 
-Create a local `.env` file with the database connection, JWT settings, mail configuration, client URL, and server port expected by the application. Never commit production credentials.
+   ```bash
+   npm install
+   ```
+
+3. Create `.env` in the repository root and provide the values used by the server:
+
+   ```dotenv
+   NODE_ENV=development
+   PORT=3000
+   DATABASE=mongodb://127.0.0.1:27017/aasd
+   JWT_SECRET=replace-with-a-long-random-value
+   JWT_EXPIRE_IN=1d
+   REFRESH_TOKEN_SECRET=replace-with-another-long-random-value
+   REFRESH_TOKEN_EXPIRE_IN=30d
+   EMAIL_USER=your-development-email
+   EMAIL_PASSWORD=your-email-app-password
+   ```
+
+4. Start the API and Socket.IO server:
+
+   ```bash
+   npm start
+   ```
+
+5. Keep this terminal open. The API uses `http://localhost:3000` by default and the React client should be started separately from the `AASD-Client` repository.
+
+Never commit real database, JWT, or email credentials.
 
 ## Structure
 
